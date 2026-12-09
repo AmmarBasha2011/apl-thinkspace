@@ -1,20 +1,20 @@
 {
-  "name": "thinkspace",
-  "package": "thinkspace",
-  "version": "1.0.0",
-  "title": "مكتبة thinkspace — مكتبة thinkspace للغة APL للغة APL",
-  "description": "مكتبة thinkspace للغة APL. كلمات عربية للغة APL تلف حزمة thinkspace.",
-  "entry": "thinkspace_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "thinkspace"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "thinkspace"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-thinkspace"
+ "name": "thinkspace",
+ "package": "thinkspace",
+ "version": "1.0.0",
+ "title": "مكتبة thinkspace للغة APL",
+ "description": "مكتبة thinkspace للغة APL. كلمات عربية للغة APL تلف حزمة thinkspace.",
+ "entry": "thinkspace_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "thinkspace"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "thinkspace"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-thinkspace"
 }
